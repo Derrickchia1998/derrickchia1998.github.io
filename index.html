@@ -61,6 +61,8 @@
   .tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
   .tag{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--muted)}
   .card.featured{grid-column:1/-1}
+  .card .shot{width:100%;border-radius:8px;border:1px solid var(--line);margin-bottom:16px;display:block}
+  .card .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
   .card .more{margin-top:14px;font-weight:600;font-size:15px}
 
   .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -170,6 +172,18 @@
     <h2>Projects</h2>
     <p class="sub">Hands-on projects with public or sample data.</p>
     <div class="cards">
+      <div class="card featured">
+        <a href="projects/marketing-dashboard/"><img class="shot" src="assets/dashboard-preview.jpg" alt="Marketing Performance Dashboard preview"></a>
+        <div class="ctx">Interactive dashboard · sample data</div>
+        <h3>Marketing Performance Dashboard</h3>
+        <p>A four-tab dashboard covering the full journey from ad spend to revenue and hiring: <b>Lead Performance</b> (funnel, paid vs organic, lead type by month), <b>Sales Performance</b> (brand, product, retail shop and region), <b>Marketing Spend</b> (spend, clicks, Evergreen vs Special Boost campaigns, ad spend vs sales ROI) and <b>HR Recruitment</b> (candidate pipeline, sources and acceptance rates).</p>
+        <p>Filter by date, brand, region and lead type, or upload your own Excel file in the same format and the dashboard rebuilds itself in the browser.</p>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Excel data model</span><span class="tag">Funnel analysis</span><span class="tag">Marketing ROI</span><span class="tag">HR analytics</span></div>
+        <div class="links">
+          <a class="btn primary" href="projects/marketing-dashboard/" target="_blank" rel="noopener">Open live dashboard</a>
+          <a class="btn ghost" href="projects/marketing-dashboard/Sample_Input_Data.xlsx">Download sample data (.xlsx)</a>
+        </div>
+      </div>
       <div class="card featured">
         <div class="ctx">End-to-end analytics pipeline</div>
         <h3>Merchandise Sales Analysis</h3>
