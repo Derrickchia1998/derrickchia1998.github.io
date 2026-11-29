@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derrick Chia | Data Analyst, Business &amp; Marketing Analytics</title>
+<meta name="description" content="Derrick Chia — Data Analyst in Singapore specialising in marketing, CRM, revenue reporting, forecasting and automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f6f2; --card:#ffffff; --ink:#1c2321; --muted:#5d6763; --line:#e3e1da;
+    --accent:#0f6b5c; --accent-soft:#e3f0ec; --max:1040px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;background:rgba(247,246,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .brand{font-weight:700;color:var(--ink)}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+  nav ul a{color:var(--muted)}
+  @media(max-width:640px){nav ul{display:none}}
+
+  header.hero{padding:72px 0 56px}
+  .hero-grid{display:grid;grid-template-columns:1fr 200px;gap:48px;align-items:center}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  h1{font-family:Fraunces,Georgia,serif;font-size:clamp(36px,5vw,54px);line-height:1.1;margin:10px 0 18px;font-weight:600}
+  .lead{font-size:18px;color:var(--muted);max-width:620px}
+  .avatar{width:200px;height:200px;border-radius:50%;object-fit:cover;border:6px solid var(--card);box-shadow:0 8px 30px rgba(0,0,0,.08)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--accent)}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{color:var(--accent);background:transparent}
+  .btn:hover{text-decoration:none;opacity:.9}
+  @media(max-width:720px){.hero-grid{grid-template-columns:1fr}.avatar{width:120px;height:120px;order:-1}}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .stat b{display:block;font-size:28px;color:var(--accent);line-height:1.2}
+  .stat span{font-size:13px;color:var(--muted)}
+  @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:600;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:28px}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:720px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card .ctx{font-size:13px;color:var(--muted);margin-bottom:12px}
+  .card p{font-size:15px;margin-bottom:10px}
+  .card .result{background:var(--accent-soft);border-radius:8px;padding:10px 12px;font-size:14px;margin-top:auto}
+  .card .result b{color:var(--accent)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+  .tag{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--muted)}
+  .card.featured{grid-column:1/-1}
+  .card .more{margin-top:14px;font-weight:600;font-size:15px}
+
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:720px){.skills{grid-template-columns:1fr}}
+  .skills h3{font-size:15px;margin-bottom:10px}
+
+  .timeline{display:flex;flex-direction:column;gap:18px}
+  .job{display:grid;grid-template-columns:200px 1fr;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .job .when{font-size:14px;color:var(--muted)}
+  .job h3{font-size:18px}
+  .job .co{color:var(--accent);font-weight:600;font-size:15px;margin-bottom:10px}
+  .job ul{padding-left:18px;font-size:15px}
+  .job h4{font-size:14px;font-weight:600;margin:14px 0 6px;color:var(--ink)}
+  .job .co + h4{margin-top:4px}
+  .job li{margin-bottom:6px}
+  @media(max-width:720px){.job{grid-template-columns:1fr;gap:6px}}
+
+  .contact{text-align:center}
+  .contact .cta{justify-content:center}
+  footer{padding:28px 0;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Derrick Chia</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Data Analyst · Business &amp; Marketing Analytics</div>
+        <h1>I find out why the numbers don't add up, and fix it.</h1>
+        <p class="lead">I'm Derrick, a business-focused data analyst in Singapore. I turn messy marketing, CRM and revenue data into clear KPI rules, reliable forecasts and dashboards that managers actually use, today across 60+ preschool centres.</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See my work</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/derrick-chia-7795901b7" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="mailto:Derrickchia1998@gmail.com">Email me</a>
+        </div>
+      </div>
+      <img class="avatar" src="assets/profile.jpg" alt="Photo of Derrick Chia">
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>~80%</b><span>less manual KPI reporting through automation</span></div>
+      <div class="stat"><b>60+</b><span>centres on one consistent set of KPIs</span></div>
+      <div class="stat"><b>100+</b><span>ad sets traced to real contract signings</span></div>
+      <div class="stat"><b>~60%</b><span>of forecast changes now traceable</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="sub">Case studies from my roles, described without confidential data.</p>
+    <div class="cards">
+
+      <div class="card">
+        <div class="ctx">Babilou Family Singapore · Marketing &amp; CRM analytics</div>
+        <h3>From ad-platform leads to real contracts</h3>
+        <p>Ad platforms reported more leads than the CRM could confirm. I built a four-layer lead tracking model (acquisition type → channel → platform → source) and matched Meta and Google leads against valid HubSpot records, removing tests and duplicates.</p>
+        <div class="tags"><span class="tag">HubSpot</span><span class="tag">Meta Ads</span><span class="tag">Google Ads</span><span class="tag">GA4</span><span class="tag">Attribution</span></div>
+        <div class="result"><b>Result:</b> 15+ channels and 100+ ad sets compared on cost per <em>real</em> lead and contract, so management could make better budget decisions.</div>
+      </div>
+
+      <div class="card">
+        <div class="ctx">Babilou Family Singapore · KPI governance</div>
+        <h3>When conversion rose but enrolment didn't</h3>
+        <p>Sales conversion was improving and churn was falling, yet the enrolment projection didn't reflect it. Instead of accepting the report, I worked with the Digital team to redefine funnel stages, enrolments, withdrawals and new joiners based on actual system actions.</p>
+        <div class="tags"><span class="tag">KPI definition</span><span class="tag">Funnel analysis</span><span class="tag">Data quality</span></div>
+        <div class="result"><b>Result:</b> consistent reporting across 60+ centres and a more reliable basis for revenue discussions.</div>
+      </div>
+
+      <div class="card">
+        <div class="ctx">Babilou Family Singapore · Automation</div>
+        <h3>KPI reporting that runs itself</h3>
+        <p>Daily, weekly and monthly KPIs depended on people collecting numbers from different teams. I automated collection across HubSpot, LittleLives and other sources, and tightened the CRM and Zapier workflows behind them.</p>
+        <div class="tags"><span class="tag">Google Apps Script</span><span class="tag">Zapier</span><span class="tag">APIs</span></div>
+        <div class="result"><b>Result:</b> ~80% less repetitive reporting work, and updates keep running on weekends and during leave, so agencies can adjust campaign budgets sooner.</div>
+      </div>
+
+      <div class="card">
+        <div class="ctx">Grof · Subscription revenue analytics</div>
+        <h3>Getting MRR and churn right</h3>
+        <p>I rewrote the SQL behind MRR to handle add-ons, one-time fees and non-recurring charges, and defined rules for paused, cancelled, resumed, upgraded and downgraded subscriptions. Python ETL and Airflow pipelines brought in Chargebee, HubSpot, Google Ads and GA data.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Airflow</span><span class="tag">Superset</span><span class="tag">Metabase</span></div>
+        <div class="result"><b>Result:</b> ~20% faster report preparation, ~80% less manual KPI work, and trusted MRR, churn and NDR numbers.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Hands-on projects with public or sample data.</p>
+    <div class="cards">
+      <div class="card featured">
+        <div class="ctx">End-to-end analytics pipeline</div>
+        <h3>Merchandise Sales Analysis</h3>
+        <p>Extract, clean and transform a merchandise sales dataset, load it to BigQuery, and build dashboards on product mix, customer demographics, seasonality and shipping. Includes cohort and profitability analysis.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">Looker Studio</span><span class="tag">Cohort analysis</span></div>
+        <a class="more" href="projects/merchandise-sales-analysis.html">Read the case study →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">The tools I use, and what I use them for.</p>
+    <div class="skills">
+      <div class="card">
+        <h3>Analytics</h3>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">Forecasting</span><span class="tag">KPI definition</span><span class="tag">Funnel analysis</span><span class="tag">Churn analysis</span><span class="tag">Marketing attribution</span><span class="tag">Data quality</span></div>
+      </div>
+      <div class="card">
+        <h3>BI &amp; platforms</h3>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">Qlik Sense</span><span class="tag">Looker Studio</span><span class="tag">Superset</span><span class="tag">Metabase</span><span class="tag">BigQuery</span><span class="tag">HubSpot</span><span class="tag">GA4</span><span class="tag">Meta Ads</span><span class="tag">Google Ads</span></div>
+      </div>
+      <div class="card">
+        <h3>Automation</h3>
+        <div class="tags"><span class="tag">Google Apps Script</span><span class="tag">Zapier</span><span class="tag">API integrations</span><span class="tag">Python ETL</span><span class="tag">Airflow</span><span class="tag">AI-assisted development</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="timeline">
+      <div class="job">
+        <div class="when">May 2025 – Present</div>
+        <div>
+          <h3>Marketing Performance Analyst</h3>
+          <div class="co">Babilou Family Singapore</div>
+          <h4>KPI governance &amp; business intelligence</h4>
+          <ul>
+            <li>Helped define consistent business rules for sales funnel stages, enrolment, withdrawals and new joiners based on actual CRM and enrolment system actions, improving management confidence in performance reports.</li>
+            <li>Spotted that better sales conversion and lower churn did not match projected enrolment; worked with Digital to investigate the data rules and improve reporting reliability for revenue discussions.</li>
+            <li>Provided consistent reporting across 60+ centres so management could compare performance and focus where action was needed.</li>
+          </ul>
+          <h4>Budget forecasting &amp; business planning</h4>
+          <ul>
+            <li>Rebuilt annual sales funnel and enrolment forecasts with formulas, reducing hardcoded adjustments and making ~60% of planning changes traceable.</li>
+            <li>Used funnel and churn analysis to support decisions on marketing spend versus conversion improvement, informing Finance revenue / EBITDA forecasts and Operations / HR staffing plans.</li>
+          </ul>
+          <h4>Marketing &amp; CRM analytics</h4>
+          <ul>
+            <li>Built a four-layer lead tracking approach (acquisition type, channel, platform, source detail), comparing 15+ paid and organic channels and 100+ ad sets to find sources that produce real contract signings.</li>
+            <li>Reconciled Meta and Google lead counts against valid HubSpot records, removing test leads and duplicates for a clearer cost-per-lead view.</li>
+          </ul>
+          <h4>Data automation &amp; process improvement</h4>
+          <ul>
+            <li>Automated daily, weekly and monthly KPI collection across HubSpot, LittleLives and other sources, cutting repetitive reporting work by ~80% and keeping updates running during leave and weekends.</li>
+            <li>Improved CRM and Zapier workflows and data checks, so agencies could monitor event campaigns and adjust budgets sooner.</li>
+          </ul>
+          <h4>Dashboards &amp; AI-assisted analytics</h4>
+          <ul>
+            <li>Designed self-service dashboards with simple filters for brand, region, date, channel, funnel stage and exclusions, refined through regular user feedback.</li>
+            <li>Used generative AI to speed up Excel models, scripts, automation, dashboards and presentations, checking results against business rules before sharing.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Mar 2024 – Dec 2024</div>
+        <div>
+          <h3>Data Analyst Executive</h3>
+          <div class="co">Grof</div>
+          <ul>
+            <li>Built dashboards in Superset, Metabase and Looker Studio for MRR, churn, growth, NDR and CRM performance.</li>
+            <li>Improved SQL calculations for MRR by handling add-ons, one-time fees and non-recurring charges, reducing report preparation time by ~20%.</li>
+            <li>Developed rules for paused, cancelled, resumed, upgraded and downgraded subscriptions so churn, growth and revenue movements were measured correctly.</li>
+            <li>Built Python ETL pipelines and Airflow workflows using Chargebee, HubSpot, Google Ads and Google Analytics, cutting manual KPI preparation by ~80%.</li>
+            <li>Prepared NDR, win-rate, average contract value and segment analysis for retention and sales reviews.</li>
+            <li>Worked with data engineers and stakeholders to investigate data quality issues and explain changes in reported performance.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Earlier</div>
+        <div>
+          <h3>Procurement / Business Development – Data Analyst</h3>
+          <div class="co">Topmix Resources Sdn Bhd</div>
+          <ul>
+            <li>Built Hot / Warm / Cold audience segments from engagement history for targeted campaigns.</li>
+            <li>Replaced paper records with a product-sample tracking system covering 500+ product variants.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Sep 2018 – Sep 2021</div>
+        <div>
+          <h3>Bachelor of Business Administration (Honours), Finance</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p class="sub">Open to Data Analyst and Business Analyst roles in Singapore and Johor Bahru.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:Derrickchia1998@gmail.com">Derrickchia1998@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/derrick-chia-7795901b7" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Derrickchia1998" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Derrick Chia</footer>
+</body>
+</html>
